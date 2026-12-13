@@ -51,3 +51,10 @@ https://github.com/siddarajbindusiddaraj-a11y/MediRemind
 ---
 
 MediRemind – Making Medicine Reminders Simple!
+## 📸 Screenshots
+
+![Home Screen](screenshots/home.png)
+
+![Medicines Screen](screenshots/medicines.png)
+
+![History Screen](screenshots/history.png)
