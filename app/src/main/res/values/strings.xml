@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MediRemind</string>
+    <string name="notification_title_format">Time for %1$s</string>
+    <string name="notification_body_format">Dosage: %1$s • Scheduled at %2$s</string>
+    <string name="action_mark_taken">Mark Taken</string>
+    <string name="action_skip">Skip</string>
+    <string name="test_notification_title">MediRemind Reminder Test</string>
+    <string name="test_notification_body">Medicine reminder notifications are active and ready.</string>
+</resources>
